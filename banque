@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monalisa Monet - Banque Mutuelle</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #005fa3;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 25px;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #005fa3;
+        }
+
+        form {
+            margin-bottom: 20px;
+        }
+
+        input[type="text"],
+        input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: #005fa3;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #004a8a;
+        }
+
+        .data {
+            margin-top: 20px;
+            background-color: #f9f9f9;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+
+        .data h3 {
+            color: #005fa3;
+        }
+
+        .data p {
+            margin: 5px 0;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 0.9em;
+            color: #777;
+        }
+
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Monalisa Monet - Banque Mutuelle</h1>
+    </header>
+
+    <div class="container">
+        <form id="loginForm">
+            <input type="text" id="username" placeholder="Nom d'utilisateur" required>
+            <input type="password" id="password" placeholder="Mot de passe" required>
+            <button type="submit">Se connecter</button>
+        </form>
+
+        <div id="dataSection" class="hidden">
+            <div class="data">
+                <h3>Informations Bancaires</h3>
+                <p><strong>Pays :</strong> France</p>
+                <p><strong>Ville :</strong> Chinon</p>
+                <p><strong>Téléphone :</strong> +33 6 44 66 07 85</p>
+                <p><strong>Email :</strong> Monalisa291290@gmail.com</p>
+                <p><strong>Hasco :</strong> Hasco</p>
+                <p><strong>Somme débloquée :</strong> 25 000€</p>
+                <p><strong>Pour débloquer :</strong> 1500€</p>
+                <p><strong>Créer une banque pour être utilisée sur GitHub :</strong> Créer une banque pour être utilisée sur GitHub</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        &copy; 2025 Monalisa Monet - Banque Mutuelle
+    </div>
+
+    <script>
+        const loginForm = document.getElementById('loginForm');
+        const dataSection = document.getElementById('dataSection');
+
+        loginForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const username = document.getElementById('username').value;
+            const password = document.getElementById('password').value;
+
+            if (username === 'Monalisa' && password === '291290') {
+                dataSection.classList.remove('hidden');
+            } else {
+                alert('Identifiants incorrects.');
+            }
+        });
+    </script>
+</body>
+</html>
